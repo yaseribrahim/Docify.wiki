@@ -59,7 +59,7 @@ _The **output layer** is the simplest, usually consisting of a single output for
      [https://www.pyimagesearch.com/2017/07/10/using-tesseract-ocr-python/](https://www.pyimagesearch.com/2017/07/10/using-tesseract-ocr-python/) 
 
 <a name="2">2</a>:
-[https://www.reddit.com/r/explainlikeimfive/comments/2psgpp/eli5_what_is_deep_learning_and_how_does_it_work/cmzmkr4?utm_source=share&utm_medium=web2x](https://www.reddit.com/r/explainlikeimfive/comments/2psgpp/eli5_what_is_deep_learning_and_how_does_it_work/cmzmkr4?utm_source=share&utm_medium=web2x) 
+     [https://www.reddit.com/r/explainlikeimfive/comments/2psgpp/eli5_what_is_deep_learning_and_how_does_it_work/cmzmkr4?utm_source=share&utm_medium=web2x](https://www.reddit.com/r/explainlikeimfive/comments/2psgpp/eli5_what_is_deep_learning_and_how_does_it_work/cmzmkr4?utm_source=share&utm_medium=web2x)
 
 <a name="3">3</a>:
      [https://stackoverflow.com/a/35347548](https://stackoverflow.com/a/35347548) 
